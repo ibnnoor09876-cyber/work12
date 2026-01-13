@@ -1,0 +1,22 @@
+
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+    align-items: center;
+}
+.navbar{
+    height: 85px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+}
+
+
+.logo{
+    background-image: url(perfume.jpg);
+    height: 80px;
+    width: 100px;
+    background-size: cover;
+}
+    
